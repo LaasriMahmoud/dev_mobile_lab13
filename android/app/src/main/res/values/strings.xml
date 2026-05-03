@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MapApplication</string>
+    <string name="new_location">Lat: %1$s, Lng: %2$s, Alt: %3$s, Acc: %4$s</string>
+</resources>
